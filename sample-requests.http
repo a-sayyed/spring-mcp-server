@@ -1,0 +1,7 @@
+GET http://127.0.0.1:8080/actuator
+Accept: application/json
+
+<> 2026-02-05T103356.200.json
+
+###
+
